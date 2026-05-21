@@ -55,4 +55,22 @@ export const CATEGORIES: Category[] = [
       'branch', 'release', 'rollback', 'feature flag', 'A/B test',
     ],
   },
+  {
+    id: 'gen-z-brainrot',
+    name: 'Gen Z Brainrot',
+    description: 'No cap, this meeting is giving main character energy',
+    icon: '🧠',
+    words: [
+      'no cap', 'slay', 'bussin', 'rizz', 'vibe check',
+      'lowkey', 'highkey', 'hits different', 'understood the assignment', 'main character',
+      'NPC', 'rent free', 'touch grass', 'it\'s giving', 'sending me',
+      'based', 'mid', 'W', 'L', 'ratio',
+      'sus', 'ghosted', 'era', 'ate that', 'periodt',
+      'fr fr', 'on god', 'sheesh', 'no printer', 'caught in 4K',
+      'the vibe', 'slaps', 'goes hard', 'not the', 'core',
+      'giving energy', 'delulu', 'roman empire', 'situationship', 'ick',
+      'beige flag', 'gatekeep', 'gaslight', 'girlboss', 'manifest',
+      'cheugy', 'drip', 'flex', 'it\'s a vibe', 'valid',
+    ],
+  },
 ];
