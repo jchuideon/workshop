@@ -1,0 +1,7 @@
+{
+  "name": "workshop",
+  "private": true,
+  "scripts": {
+    "audit:standards": "node scripts/audit-standards.mjs"
+  }
+}
